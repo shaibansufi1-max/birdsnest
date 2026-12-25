@@ -1,38 +1,52 @@
-🐦 Birds Nest Resort — Landing Page
+🐦 Birds Nest Resort – Landing Page
 
 A fast, responsive, and lightweight landing page for Birds Nest Resort, located in Kinhavali, Shahapur, Thane, Maharashtra.
 
-Designed to convert visitors from Meta Ads campaigns into direct WhatsApp enquiries.
+Designed to convert Meta Ads visitors into direct WhatsApp enquiries and resort bookings.
 
 🌿 Project Overview
 
-Birds Nest Resort's landing page provides visitors with information about the resort, cottages, experiences, events, and booking enquiries.
+Birds Nest Resort is a modern landing page designed to showcase the resort, cottages, experiences, corporate offsites, weddings, and celebrations.
 
-Key objectives:
+The website focuses on providing visitors with an engaging experience and making enquiries simple through WhatsApp integration.
 
-Showcase the resort through attractive visuals and video.
+Key Objectives
+Showcase resort facilities and experiences.
 Generate direct WhatsApp booking enquiries.
-Promote corporate offsites, weddings, and celebrations.
+Promote cottages and accommodation.
+Generate leads for corporate offsites and weddings.
 Track visitor interactions through Meta Pixel.
 ✨ Features
-Responsive landing page for desktop and mobile.
+Fully responsive design.
+Modern and attractive user interface.
 Hero section with background video.
-Resort gallery and cottage highlights.
+Resort photo gallery.
+Cottage highlights.
 Experiences and activities section.
 Guest reviews and testimonials.
 Location and travel information.
 Frequently Asked Questions (FAQ).
 Availability enquiry form.
 Dedicated events and wedding landing page.
-WhatsApp and phone call integration.
-Meta Pixel event tracking.
-Lightweight, dependency-free implementation.
+WhatsApp integration.
+Direct phone call functionality.
+Meta Pixel tracking.
+Lightweight and fast-loading website.
+🛠️ Technologies Used
+HTML5
+CSS3
+JavaScript
+WhatsApp Integration
+Meta Pixel
+
+No frameworks, npm packages, or build tools required.
+
 📁 Project Structure
 text
 birdsnest/
 │
 ├── assets/
-│   ├── Resort images
+│   ├── Resort Images
 │   ├── Logo
 │   └── hero-loop.mp4
 │
@@ -46,50 +60,37 @@ birdsnest/
 ├── favicon.svg
 └── README.md
 
-🛠️ Technologies Used
-HTML5
-CSS3
-JavaScript
-WhatsApp Integration
-Meta Pixel
-
-No frameworks, npm packages, or build tools are required.
-
 ⚙️ Configuration
 
-Most frequently updated settings are available in config.js.
+All important website settings are managed through config.js.
 
-You can configure:
+You can update:
 
 Hero background video URL.
 WhatsApp contact number.
-Phone number and display number.
+Phone number.
+Phone display number.
 Meta Pixel ID.
 
-Update the configuration values and save the file.
+Simply update the required values in config.js and save the file.
 
 🚀 Getting Started
-1. Clone the repository
+1. Clone the Repository
 bash
 git clone https://github.com/shaibansufi1-max/birdsnest.git
 
-2. Open the project
+2. Navigate to the Project Folder
 bash
 cd birdsnest
 
-3. Run locally
+3. Run the Website Locally
 
 Using Python:
 
 bash
 python -m http.server 3000
 
-
-Open your browser:
-
-text
-http://localhost:3000
-
+4. Open in Browser
 
 Main landing page:
 
@@ -102,51 +103,72 @@ Events and wedding page:
 text
 http://localhost:3000/events.html
 
-📲 WhatsApp Enquiries
+📲 WhatsApp Integration
 
-The website includes enquiry forms that generate pre-filled WhatsApp messages.
+The website includes WhatsApp-based enquiry functionality.
 
 Visitors can:
 
 Check resort availability.
 Submit booking enquiries.
 Contact the resort directly.
-Enquire about corporate events and celebrations.
-📊 Meta Pixel Tracking
+Enquire about corporate events.
+Enquire about weddings and celebrations.
 
-The website supports Meta Pixel tracking for important visitor interactions.
+Forms validate the submitted information and generate pre-filled WhatsApp messages.
 
-Tracked actions include:
+📊 Meta Pixel Integration
 
-Lead generation.
-WhatsApp button clicks.
-Phone call clicks.
+Meta Pixel is integrated to track important visitor interactions and marketing conversions.
 
-The Pixel ID and configuration can be updated in config.js.
+Tracked Events
+User Action	Custom Event	Standard Event
+Availability Form	form_submit	Lead
+Events Enquiry	form_submit	Lead
+WhatsApp Click	whatsapp_click	Contact
+Phone Call Click	call_click	Contact
+
+The Pixel ID can be configured in config.js.
 
 🌐 Deployment
 
-This is a static website and can be deployed using any static web hosting provider.
+This is a static website and can be deployed on any compatible static hosting platform.
 
-Upload the complete project folder, ensuring that HTML, CSS, JavaScript, and asset files retain their directory structure.
+For deployment:
+
+Upload the complete birdsnest folder.
+Maintain the existing folder structure.
+Ensure all assets are uploaded.
+Verify both HTML pages.
+Test WhatsApp and phone integrations.
+Verify Meta Pixel tracking.
 
 Both index.html and events.html should be deployed together.
 
-📝 Pre-Launch Checklist
+✅ Pre-Launch Checklist
 
-Before running advertising campaigns, verify:
+Before launching advertising campaigns, verify:
 
 Resort contact number.
 WhatsApp integration.
 Cottage pricing and inclusions.
-Resort photos and video permissions.
-Google and Tripadvisor review details.
-Meta Pixel installation and events.
-Mobile and desktop responsiveness.
-All enquiry forms and links.
-📄 License
-
-This project is intended for Birds Nest Resort's website and marketing purposes.
+Google review rating.
+Tripadvisor review rating.
+Customer testimonial permissions.
+Resort photo permissions.
+Hero background video.
+Meta Pixel installation.
+Enquiry form functionality.
+Mobile responsiveness.
+Desktop responsiveness.
+📍 Resort Location
 
 Birds Nest Resort
+
 Kinhavali, Shahapur, Thane, Maharashtra, India.
+
+📄 License
+
+This project is developed for Birds Nest Resort's website and digital marketing purposes.
+
+Developed for Birds Nest Resort 🐦
